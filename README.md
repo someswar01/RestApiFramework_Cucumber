@@ -1,72 +1,55 @@
-# 🚀 REST API Automation Framework | Rest Assured | TestNG | Java
+🚀 REST API Automation Framework | Rest Assured | Cucumber | Java
+📌 Overview
+This project is a scalable and reusable REST API Automation Framework developed using Java, Rest Assured, and Cucumber (BDD).
 
-## 📌 Overview
+The framework leverages Layered Architecture, Builder Pattern, API Chaining, POJO Mapping, and Generic Programming principles to make API automation clean, maintainable, and extensible. With Cucumber, test scenarios are written in Gherkin syntax, ensuring better readability and collaboration between QA, developers, and business stakeholders.
 
-This project is a scalable and reusable REST API Automation Framework developed using **Java**, **Rest Assured**, and **TestNG**.
+🛠 Tech Stack
+Java
 
-The framework follows **Layered Architecture**, **Builder Pattern**, **API Chaining**, **POJO Mapping**, and **Generic Programming** principles to make API automation clean, maintainable, and extensible.
-
----
-
-# 🛠 Tech Stack
-
-* Java
-* Rest Assured
-* TestNG
-* Maven
-* Jackson (POJO Mapping)
-* Lombok
-* Log4j
-* Git & GitHub
-
----
-
-# 📂 Framework Architecture
-
-```
-Tests
-   │
-   ▼
-Services
-   │
-   ▼
-Generic RestClient
-   │
-   ▼
-Request Builder
-   │
-   ▼
 Rest Assured
-```
 
----
+Cucumber (BDD)
 
-# 🔄 State Management
+Maven
 
-```
-AuthenticationManager
-        │
-        ▼
-      Token
+Jackson (POJO Mapping)
 
-ProductManager
-        │
-        ▼
-     ProductId
+Lombok
 
-OrderManager
-        │
-        ▼
-      OrderId
-```
+Log4j
 
-The framework automatically stores and reuses runtime values across API calls.
+Git & GitHub
 
----
+📂 Framework Architecture
+Feature Files (Gherkin)
+│
+▼
+Step Definitions
+│
+▼
+Services
+│
+▼
+Generic RestClient
+│
+▼
+Request Builder
+│
+▼
+Rest Assured
 
-# 📁 Project Structure
+🔄 State Management
+AuthenticationManager → Token
 
-```
+ProductManager → ProductId
+
+OrderManager → OrderId
+
+The framework automatically stores and reuses runtime values across API calls, enabling end-to-end API chaining.
+
+📁 Project Structure
+Code
 src
 │
 ├── builders
@@ -78,36 +61,43 @@ src
 ├── pojo
 ├── services
 ├── specifications
-├── tests
+├── steps
+├── features
 └── utils
-```
+✨ Features
+Generic RestClient
 
----
+Generic Request Builder
 
-# ✨ Features
+Generic RequestData Model
 
-* Generic RestClient
-* Generic Request Builder
-* Generic RequestData Model
-* Generic Response Specification
-* Builder Pattern
-* Layered Architecture
-* API Chaining
-* POJO Serialization & Deserialization
-* Authentication Manager
-* Product Manager
-* Order Manager
-* Multipart Request Support
-* Query Parameters
-* Path Parameters
-* Form Parameters
-* Centralized Response Validation
-* Reusable Services
+Generic Response Specification
 
----
+Builder Pattern
 
-# 🔥 Implemented APIs
+Layered Architecture
 
+API Chaining
+
+POJO Serialization & Deserialization
+
+Authentication Manager
+
+Product Manager
+
+Order Manager
+
+Multipart Request Support
+
+Query Parameters / Path Parameters / Form Parameters
+
+Centralized Response Validation
+
+Reusable Services
+
+BDD with Cucumber (Gherkin syntax)
+
+🔥 Implemented APIs
 ✅ Login
 
 ✅ Add Product (Multipart)
@@ -118,97 +108,80 @@ src
 
 ✅ Delete Product
 
----
+🔗 End-to-End API Flow
+Login → Add Product → Create Order → Get Order Details → Delete Product
 
-# 🔗 End-to-End API Flow
+🎯 Design Patterns Used
+Layered Architecture
 
-```
-Login
-   │
-   ▼
-Add Product
-   │
-   ▼
-Create Order
-   │
-   ▼
-Get Order Details
-   │
-   ▼
-Delete Product
-```
+Builder Pattern
 
----
+Singleton Manager
 
-# 🎯 Design Patterns Used
+Generic Programming
 
-* Layered Architecture
-* Builder Pattern
-* Singleton Manager
-* Generic Programming
-* POJO Mapping
-* API Chaining
+POJO Mapping
 
----
+API Chaining
 
-# ▶️ How to Run
+▶️ How to Run
+Clone the repository:
 
-Clone the repository
+bash
+git clone https://github.com/someswar01/RestApiFramework_Cucumber.git
+Navigate to the project:
 
-```
-git clone https://github.com/someswar01/RestAPIFramework1_TestNG.git
-```
+bash
+cd RestApiFramework_Cucumber
+Run the tests with Maven:
 
-Navigate to the project
-
-```
-cd RestAPIFramework1_TestNG
-```
-
-Run the tests
-
-```
+bash
 mvn clean test
-```
+Or execute via Cucumber runner in your IDE.
 
-Or execute using TestNG from your IDE.
+📈 Future Enhancements
+PUT & PATCH APIs
 
----
+JSON Schema Validation
 
-# 📈 Future Enhancements
+Extent Reports
 
-* PUT API
-* PATCH API
-* JSON Schema Validation
-* Extent Reports
-* Retry Mechanism
-* Data Providers
-* Environment Switching (QA/UAT/PROD)
-* Jenkins Integration
-* Azure Pipelines
-* Docker
-* Parallel Execution
-* GitHub Actions
+Retry Mechanism
 
----
+Data Providers
 
-# 👨‍💻 Author
+Environment Switching (QA/UAT/PROD)
 
-**Somesh C**
+Jenkins Integration
 
+Azure Pipelines
+
+Docker
+
+Parallel Execution
+
+GitHub Actions
+
+👨‍💻 Author
+Somesh C  
 Automation Test Engineer
 
 Specialized in:
 
-* Selenium with Java
-* Playwright
-* REST Assured
-* API Automation
-* TestNG
-* Cucumber
-* CI/CD
-* Git & GitHub
+Selenium with Java
 
----
+Playwright
 
-## ⭐ If you find this project useful, don't forget to star the repository!
+REST Assured
+
+API Automation
+
+TestNG & Cucumber
+
+CI/CD
+
+Git & GitHub
+
+⭐ If you find this project useful, don’t forget to star the repository!
+
+This version emphasizes Cucumber (BDD) as the test runner instead of TestNG, aligning perfectly with your new repo.
